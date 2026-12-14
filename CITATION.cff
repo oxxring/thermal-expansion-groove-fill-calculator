@@ -1,0 +1,11 @@
+cff-version: 1.2.0
+title: OXXRING O-Ring Thermal Expansion & Swell Groove-Fill Calculator
+message: "If you use this screening calculator in hardware verification, please cite it as below."
+type: software
+authors:
+  - name: "OXXRING Industrial Sealing Engineering Team"
+repository-code: "https://github.com/oxxring/thermal-expansion-groove-fill-calculator"
+url: "https://oxxring.com/pages/o-ring-groove-design-calculator"
+license: MIT
+version: "1.0.0"
+date-released: "2026-12-14"
