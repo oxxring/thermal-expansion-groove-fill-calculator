@@ -1,5 +1,7 @@
 # OXXRING O-Ring Thermal Expansion & Swell Groove-Fill Calculator
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25460745.svg)](https://doi.org/10.5281/zenodo.25460745)
+
 Zero-dependency Python 3 engineering utility for checking whether **elastomer thermal expansion** (roughly 5–10x higher than steel housings) combined with **fluid/chemical swell** pushes a compressed O-ring past the safe **85% static / 80% dynamic gland-fill threshold** at peak operating temperature.
 
 ## Quick Usage

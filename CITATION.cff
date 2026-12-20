@@ -1,11 +1,19 @@
 cff-version: 1.2.0
-title: OXXRING O-Ring Thermal Expansion & Swell Groove-Fill Calculator
-message: "If you use this screening calculator in hardware verification, please cite it as below."
-type: software
-authors:
-  - name: "OXXRING Industrial Sealing Engineering Team"
+message: "If you use this engineering software or dataset, please cite it as below."
+title: "OXXRING O-Ring Thermal Expansion & Fluid Swell Groove-Fill Calculator"
+version: "1.0.1"
+date-released: "2026-12-21"
+doi: "10.5281/zenodo.25460745"
+identifiers:
+  - type: doi
+    value: "10.5281/zenodo.25460745"
+    description: "Concept DOI (always resolves to latest archived version on CERN Zenodo)"
+  - type: doi
+    value: "10.5281/zenodo.25460746"
+    description: "Version 1.0.1 archived snapshot on CERN Zenodo"
+license: "MIT"
+url: "https://github.com/oxxring/thermal-expansion-groove-fill-calculator"
 repository-code: "https://github.com/oxxring/thermal-expansion-groove-fill-calculator"
-url: "https://oxxring.com/pages/o-ring-groove-design-calculator"
-license: MIT
-version: "1.0.0"
-date-released: "2026-12-14"
+authors:
+  - name: "OXXRING Technical Applications Team"
+    affiliation: "OXXRING (Sichuangda Technology Limited)"
