@@ -1,0 +1,37 @@
+{
+  "title": "OXXRING O-Ring Thermal Expansion & Fluid Swell Groove-Fill Calculator",
+  "description": "Zero-dependency Python 3 engineering screener modeling coupled multiplicative thermal expansion and chemical fluid swell against static (85%) and dynamic (80%) groove-fill thermal-lock limits across NBR, HNBR, EPDM, FKM, VMQ, and FFKM with ISO 3601 / AS568 worst-case tolerance stack-ups. Maintained by OXXRING Technical Applications Team (https://oxxring.com).",
+  "upload_type": "software",
+  "license": "mit",
+  "creators": [
+    {
+      "name": "OXXRING Technical Applications Team",
+      "affiliation": "Sichuangda Technology Limited (Hong Kong)"
+    }
+  ],
+  "keywords": [
+    "O-ring groove fill",
+    "thermal expansion",
+    "elastomer swell",
+    "groove lock",
+    "AS568",
+    "ISO 3601"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "https://oxxring.com/pages/o-ring-groove-design-calculator",
+      "relation": "isSupplementTo",
+      "scheme": "url"
+    },
+    {
+      "identifier": "https://oxxring.com/blogs/knowledge-base/fkm-vs-epdm-vs-nbr-o-ring-selection-failure-guide",
+      "relation": "isDocumentedBy",
+      "scheme": "url"
+    },
+    {
+      "identifier": "https://oxxring.com/blogs/knowledge-base/cnc-coolant-spindle-rotary-union-o-ring-selection",
+      "relation": "isCitedBy",
+      "scheme": "url"
+    }
+  ]
+}
