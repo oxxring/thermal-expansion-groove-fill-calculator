@@ -1,0 +1,44 @@
+[build-system]
+requires = ["setuptools>=68.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "oxxring-thermal-fill"
+version = "1.1.0"
+description = "Zero-dependency O-ring volumetric thermal expansion and chemical fluid swell groove-fill calculator checking 85% static / 80% dynamic thermal-lock limits across NBR, HNBR, EPDM, FKM, VMQ, and FFKM."
+readme = "README.md"
+license = "MIT"
+license-files = ["LICENSE"]
+requires-python = ">=3.9"
+authors = [
+  {name = "OXXRING Technical Applications Team", email = "support@oxxring.com"}
+]
+keywords = ["o-ring", "thermal-expansion", "groove-fill", "gland", "elastomer", "fkm", "epdm", "ffkm", "sealing", "mechanical-engineering"]
+classifiers = [
+  "Development Status :: 5 - Production/Stable",
+  "Intended Audience :: Manufacturing",
+  "Intended Audience :: Science/Research",
+  "Intended Audience :: Developers",
+  "Programming Language :: Python :: 3",
+  "Programming Language :: Python :: 3.9",
+  "Programming Language :: Python :: 3.10",
+  "Programming Language :: Python :: 3.11",
+  "Programming Language :: Python :: 3.12",
+  "Topic :: Scientific/Engineering",
+]
+dependencies = []
+
+[project.urls]
+Homepage = "https://oxxring.com/pages/o-ring-groove-design-calculator"
+Documentation = "https://oxxring.github.io/"
+Repository = "https://github.com/oxxring/thermal-expansion-groove-fill-calculator"
+"CERN Zenodo DOI" = "https://doi.org/10.5281/zenodo.25460745"
+"Extrusion Clearance Calculator" = "https://pypi.org/project/oxxring-extrusion-calc/"
+"Groove DXF Generator" = "https://pypi.org/project/oxxring-groove-dxf/"
+"Elastomer MCP Server" = "https://pypi.org/project/oxxring-elastomer-mcp/"
+
+[project.scripts]
+oxxring-thermal-fill = "oxxring_thermal_fill.calculator:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]

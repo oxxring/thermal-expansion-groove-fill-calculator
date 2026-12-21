@@ -6,9 +6,11 @@ import sys
 import unittest
 
 REPO_ROOT = pathlib.Path(__file__).resolve().parents[1]
-sys.path.insert(0, str(REPO_ROOT / "scripts"))
+for _p in (REPO_ROOT / "src", REPO_ROOT / "scripts"):
+    if str(_p) not in sys.path:
+        sys.path.insert(0, str(_p))
 
-from thermal_groove_fill import screen_thermal_groove_fill  # noqa: E402
+from oxxring_thermal_fill import screen_thermal_groove_fill  # noqa: E402
 
 FORBIDDEN_TM = re.compile(r"\b(viton|kalrez|buna-?n|teflon|aflas|dupont|chemours)\b", re.I)
 
@@ -134,10 +136,11 @@ class TestThermalGrooveFill(unittest.TestCase):
         self.assertIn(parsed["status"], {"PASS", "CAUTION", "FAIL"})
         self.assertEqual(parsed["material"], "VMQ")
 
+        skip_dirs = {".git", "build", "dist", ".venv", "__pycache__"}
         for p in REPO_ROOT.rglob("*"):
-            if p.resolve() == pathlib.Path(__file__).resolve():
+            if p.resolve() == pathlib.Path(__file__).resolve() or any(d in p.parts for d in skip_dirs):
                 continue
-            if p.is_file() and p.suffix in {".py", ".md", ".cff", ".txt", ".json"}:
+            if p.is_file() and p.suffix in {".py", ".md", ".cff", ".toml", ".txt", ".json"}:
                 content = p.read_text(encoding="utf-8", errors="ignore")
                 self.assertEqual(FORBIDDEN_TM.findall(content), [], f"Trademark leak in {p}")
 
